@@ -23,5 +23,5 @@ Bhathrinaathan Muthuramalingam Bhanumathi · Trinity College Dublin · 2026
 
 ## Companion resources
 
-- **Model:** [`Bhathri/raft-supply-chain-llama3`](https://huggingface.co/bhathri/raft-supply-chain-llama3)
+- **Model:** [`bhathri/raft-supply-chain-llama3`](https://huggingface.co/bhathri/raft-supply-chain-llama3)
 - **Code:** [`github.com/Bhathrinaathan/supply-chain-kg-rag`](https://github.com/Bhathrinaathan/supply-chain-kg-rag)

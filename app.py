@@ -260,7 +260,7 @@ def render_live_inference_notice():
         "on all 292 test events on an M4 MacBook Air."
     )
     st.markdown(
-        "**Model:** [`Bhathrinaathan/raft-supply-chain-llama3`](https://huggingface.co/Bhathrinaathan/raft-supply-chain-llama3)"
+        "**Model:** [`bhathri/raft-supply-chain-llama3`](https://huggingface.co/bhathri/raft-supply-chain-llama3)"
     )
 
 
