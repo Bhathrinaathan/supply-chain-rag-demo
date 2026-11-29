@@ -1,0 +1,74 @@
+{
+  "label": "ff",
+  "split": "test",
+  "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "adapter": "models/raft_qlora_kaggle",
+  "n_examples": 292,
+  "systems": {
+    "S1": {
+      "n": 292,
+      "precision": 0.14971115262211152,
+      "recall": 0.03129700539483646,
+      "f1": 0.0480929113759422,
+      "mrr": 0.2648021308980213,
+      "direction_accuracy": null,
+      "direction_n": 0,
+      "system": "S1",
+      "system_name": "LLM-only (no retrieval)"
+    },
+    "S2": {
+      "n": 292,
+      "precision": 0.1624424899681749,
+      "recall": 0.05232360644798712,
+      "f1": 0.07253074855034902,
+      "mrr": 0.3263339732945897,
+      "direction_accuracy": null,
+      "direction_n": 0,
+      "system": "S2",
+      "system_name": "LLM + RAG-text (BM25+BGE)"
+    },
+    "S3": {
+      "n": 292,
+      "precision": 0.17580919841193812,
+      "recall": 0.05375195848187548,
+      "f1": 0.073596206212504,
+      "mrr": 0.3131945679890885,
+      "direction_accuracy": null,
+      "direction_n": 0,
+      "system": "S3",
+      "system_name": "LLM + RAG+KG (hybrid_graph, no RAFT)"
+    },
+    "S0": {
+      "n": 292,
+      "precision": 0.19065792464765066,
+      "recall": 0.22355951032121185,
+      "f1": 0.18410713784764088,
+      "mrr": 0.34696341294596095,
+      "direction_accuracy": null,
+      "direction_n": 0,
+      "system_name": "TS-only (sector co-movement)"
+    },
+    "S4": {
+      "n": 292,
+      "precision": 0.12989508588823656,
+      "recall": 0.01776460415827904,
+      "f1": 0.029758331634481255,
+      "mrr": 0.1867865296803653,
+      "direction_accuracy": null,
+      "direction_n": 0,
+      "system": "S4",
+      "system_name": "Proposed (hybrid_graph + RAFT)"
+    },
+    "S4P": {
+      "n": 292,
+      "precision": 0.16554141554592167,
+      "recall": 0.049697595041835504,
+      "f1": 0.07103859413412696,
+      "mrr": 0.2973359450671094,
+      "direction_accuracy": null,
+      "direction_n": 0,
+      "system": "S4P",
+      "system_name": "S4' (hybrid_graph retrieval [= S3's path] + RAFT)"
+    }
+  }
+}
